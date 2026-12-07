@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <title>LINGOKATUTUBO</title>
+</head>
+<body>
+  <h1>LINGOKATUTUBO</h1>
+  <p id="status">
+    The web application is currently offline.
+  </p>
+
+  <script>
+    // Update this only with your approved demo URL.
+    const APP_URL = "";
+
+    if (APP_URL.startsWith("https://")) {
+      document.getElementById("status").textContent =
+        "Opening LINGOKATUTUBO...";
+      window.location.replace(APP_URL);
+    }
+  </script>
+</body>
+</html>
